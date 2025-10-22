@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activities Finder</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+<div class="container">
+    <h4 id="header">ACTIVITY FINDER wyszukiwarka zajęć i zabaw dla najmłodszych i nie tylko</h4>
+
+    <div class="menu-layout">
+        <label for="filterText">Wyszukaj w kategorii:</label>
+        <input type="text" id="filterText" placeholder="Wyszukaj po nazwie...">
+        <button id="infoBtn" class="button">INFO</button>
+        <button id="allBtn" class="button">WSZYSTKIE</button>
+        <button id="newestBtn" class="button">NAJNOWSZE</button>
+        <button id="lotteryBtn" class="button">WYLOSUJ</button>
+    </div>
+
+    <div class="table-header-fixed">
+        <table class="activity-table">
+            <colgroup>
+                <col style="width: 25%;">
+                <col style="width: 25%;">
+                <col style="width: 25%;">
+                <col style="width: 25%;">
+            </colgroup>
+            <thead>
+            <tr>
+                <th>NAZWA</th>
+                <th>CZAS MIN.</th>
+                <th>CZAS MAX.</th>
+                <th>OPIS</th>
+            </tr>
+            </thead>
+        </table>
+    </div>
+
+    <div class="grid-container">
+        <table id="activityGrid" class="activity-table">
+            <colgroup>
+                <col style="width: 25%;">
+                <col style="width: 25%;">
+                <col style="width: 25%;">
+                <col style="width: 25%;">
+            </colgroup>
+            <tbody id="activityGridBody">
+            </tbody>
+        </table>
+    </div>
+
+    <div class="bottom-layout">
+        <div class="radio-group-container">
+            <label>ILE OSÓB:</label>
+            <div id="howManyRadioBtn" class="radio-group">
+                <label><input type="radio" name="howMany" value="1"> 1</label>
+                <label><input type="radio" name="howMany" value="2"> 2</label>
+                <label><input type="radio" name="howMany" value="Więcej"> Więcej</label>
+            </div>
+        </div>
+
+        <div class="radio-group-container">
+            <label>RODZAJ:</label>
+            <div id="whatKindRadioBtn" class="radio-group">
+                <label><input type="radio" name="whatKind" value="Artystyczne"> Artystyczne</label>
+                <label><input type="radio" name="whatKind" value="Edukacyjne"> Edukacyjne</label>
+                <label><input type="radio" name="whatKind" value="Ruchowe"> Ruchowe</label>
+            </div>
+        </div>
+
+        <div class="radio-group-container">
+            <label>GDZIE:</label>
+            <div id="whereRadioBtn" class="radio-group">
+                <label><input type="radio" name="where" value="Na zewnątrz"> Na zewnątrz</label>
+                <label><input type="radio" name="where" value="Wewnątrz"> Wewnątrz</label>
+                <label><input type="radio" name="where" value="Do auta"> Do auta</label>
+            </div>
+        </div>
+
+        <div class="radio-group-container">
+            <label>PORA ROKU:</label>
+            <div id="seasonRadioBtn" class="radio-group">
+                <label><input type="radio" name="season" value="Lato"> Lato</label>
+                <label><input type="radio" name="season" value="Zima"> Zima</label>
+            </div>
+        </div>
+
+        <button id="chngFiltersBtn" class="button" disabled>USUŃ FILTRY</button>
+    </div>
+</div>
+
+<div id="notification" class="modal">
+    <div class="modal-content">
+            <span class="modal-text">Witaj w aplikacji ACTIVITY FINDER! Jest to narzędzie służące do wyszukiwania wszelkich aktywności, które
+                pomogą skutecznie zorganizować wolny czas dla Twojego dziecka. Znajdziesz tu propozycje zarówno wspólnych rodzinnych zabaw, jak i
+                zajęć, które Twoja pociecha może wykonywać samodzielnie.</span>
+        <button id="notificationCloseBtn" class="button modal-button">Zamknij</button>
+    </div>
+</div>
+
+<div id="notification1" class="modal">
+    <div class="modal-content">
+        <span id="notification1Text" class="modal-text"></span>
+        <button id="notification1CloseBtn" class="button modal-button">Zamknij</button>
+    </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

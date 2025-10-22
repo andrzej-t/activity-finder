@@ -1,0 +1,220 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+.container {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 1200px;
+    box-sizing: border-box;
+}
+
+#header {
+    text-align: center;
+    color: #0056b3;
+    margin-bottom: 20px;
+}
+
+.menu-layout, .bottom-layout {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+    align-items: center;
+}
+
+.menu-layout input[type="text"] {
+    flex-grow: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.button {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.button:hover:not(:disabled) {
+    background-color: #0056b3;
+}
+
+.button:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+}
+
+.grid-container {
+    margin-bottom: 20px;
+    overflow-x: auto;
+    max-height: 400px;
+    overflow-y: scroll;
+}
+
+#activityGrid {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+#activityGrid th, #activityGrid td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+#activityGrid th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.description-button {
+    padding: 5px 10px;
+    border: none;
+    border-radius: 3px;
+    background-color: #6c757d;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.description-button:hover {
+    background-color: #5a6268;
+}
+
+.activity-table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.activity-table th, .activity-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+.activity-table th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+.activity-details-row {
+    background-color: #e9ecef;
+}
+
+.activity-details {
+    padding: 10px;
+    border-top: 1px solid #dee2e6;
+    font-style: italic;
+}
+
+.radio-group-container {
+    display: flex;
+    flex-direction: column;
+    margin-right: 15px;
+    margin-bottom: 10px;
+}
+
+.radio-group-container label {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.radio-group input[type="radio"] {
+    margin-right: 5px;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.4);
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: #fefefe;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+    max-width: 500px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.modal-text {
+    margin-bottom: 20px;
+    display: block;
+    text-align: justify;
+    line-height: 1.6;
+    font-size: 1.1em;
+    color: #555;
+    padding: 0 15px;
+}
+
+.modal-button {
+    margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+    .menu-layout {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+    }
+
+    .bottom-layout {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu-layout input[type="text"] {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+
+    .button {
+        max-width: fit-content;
+        flex-shrink: 0;
+    }
+
+    .radio-group-container {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+
+    #activityGrid td {
+        word-break: break-word;
+    }
+}
