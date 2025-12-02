@@ -11,12 +11,13 @@ This project is a Spring Boot application that provides a RESTful API and fronte
 
 ## Technologies Used
 
-*   **Java 11+**
-*   **Spring Boot:** Framework for building robust, stand-alone, production-grade Spring applications.
+*   **Java 17**
+*   **Spring Boot:** Framework for building robust, stand-alone, production-grade Spring applications (version 3.3.4).
 *   **Spring Data JPA:** For database interaction and object-relational mapping.
 *   **MySQL:** Relational database management system.
 *   **Lombok:** To reduce boilerplate code (getters, setters, constructors).
 *   **Docker & Docker Compose:** For containerization and orchestration of the database and application.
+*   **Gradle 9.2.0:** Build tool for dependency management and task automation.
 
 ## How to Run Locally
 
@@ -24,8 +25,8 @@ To get the Activities Finder up and running on your local machine, follow these 
 
 ### Prerequisites
 
-*   Java Development Kit (JDK) 11 or higher (for building the JAR)
-*   Gradle (for building the JAR)
+*   Java Development Kit (JDK) 17.
+*   Gradle 9.2.0.
 *   Docker and Docker Compose installed and running on your system.
 
 ### Running from IDE (e.g., IntelliJ IDEA)
@@ -96,6 +97,6 @@ Once the application is running, you can access the API endpoints (e.g., using P
 *   **GET /v1/activities/filtered?filters=onePerson,outdoor**: Filter activities by specified criteria.
 *   (Other endpoints are available for specific filters like `/v1/name`, `/v1/min`, `/v1/max`)
 
-## Running Frontend 
+## Running Frontend
 
 The frontend application is now bundled with this backend project and located in the `resources/static/` directory. After running the application, you can access the working frontend by navigating to `http://localhost:8081` in your web browser.
